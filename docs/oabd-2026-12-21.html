@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>老年躁鬱症研究日報 &middot; OABD Daily &middot; 2026年12月21日</title>
+<meta name="description" content="2026年12月21日 老年躁鬱症 (OABD) 研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.5s ease 0.4s both; }
+  .banner-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .banner-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .banner-icon { font-size: 28px; flex-shrink: 0; }
+  .banner-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .banner-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">&#x1F9E0;</div>
+    <div class="header-text">
+      <h1>&#x8001;&#x5E74;&#x8E81;&#x9B31;&#x75C7;&#x7814;&#x7A76;&#x65E5;&#x5831; &middot; OABD Daily</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">&#x1F4C5; 2026年12月21日</span>
+        <span class="badge badge-count">&#x1F4CA; 41 &#x7BC7;&#x6587;&#x737B;</span>
+<span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>&#x1F4CB; &#x4ECA;&#x65E5;&#x6587;&#x737B;&#x8D8B;&#x52E2;</h2>
+    <p class="summary-text">本日文獻聚焦老年躁鬱症長期治療安全與神經生物標誌，特別是鋰鹽對腎臟與血管鈣化的雙重影響，以及氧化壓力與大腦抗氧化影像在認知老化中的潛在角色，顯示臨床實踐正從單純疗效評估轉向高齡族群的多重共病與精準監測。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">&#x2B50;</span>&#x4ECA;&#x65E5;&#x7CBE;&#x9078; TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>老年雙相情感障礙長期鋰鹽暴露與慢性腎臟病：系統性文獻綜述與螯合分析</h3>
+          <p class="journal-source">Current opinion in psychiatry &middot; Long term lithium exposure and chronic kidney disease in the elderly with bipolar disorder: a systematic review and meta-analysis.</p>
+          <p>本螯合分析指出50歲以上雙相情感障礙患者長期使用鋰鹽與較高慢性腎臟病風險相關，風險隨血清鋰濃度上升而增加，但與丙戊酸比較時差異變小，支持以較低血清濃度及定期腎功能監測來維持鋰鹽治療，而非直接避用。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">50歲以上罹患雙相情感障礙的成人</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">長期鋰鹽治療（不同血清鋰濃度暴露）</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">非鋰鹽暴露；較高對較低血清鋰濃度；丙戊酸對照組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">慢性腎臟病風險（污合風險比1.62，高與低濃度對比風險比2.07）</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">鋰鹽</span><span class="tag">藥物安全</span><span class="tag">老年精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>鋰鹽使用與雙相情感障礙患者跨年齡層身體共病：GAGE-BD國際橫斷面研究</h3>
+          <p class="journal-source">Acta psychiatrica Scandinavica &middot; The Association Between Lithium Use and Physical Comorbidities Across Age Groups: A Cross-Sectional Study From the Global Aging and Geriatric Experiments in Bipolar Disorder (GAGE-BD) Project.</p>
+          <p>使用國際GAGE-BD資料庫發現，鋰鹽使用者整體身體共病盛行率較低，但年齡與鋰鹽的交互作用顯著，心血管、呼吸、泌尿生殖與內分泌共病的曲線交叉點分別約發生在43歲、32歲、51歲等年齡，提示高齡族群鋰鹽安全性評估需個體化。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">18歲以上雙相情感障礙患者（含老年亞群，共2873人）</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">目前使用鋰鹽與未使用鋰鹽</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未處方鋰鹽組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">八個器官系統的身體共病盛行率與年齡×鋰鹽交互作用</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span><span class="tag">藥物安全</span><span class="tag">老年精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>鋰鹽治療與雙相情感障礙血管鈣化關聯：回顧性隊列研究</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Association between lithium treatment and vascular calcification in bipolar disorder: A retrospective cohort study.</p>
+          <p>回顧性隊列顯示鋰鹽治療與主動脈及冠狀動脈鈣化機率顯著降低（調整後OR分別為0.11與0.19），暗示鋰鹽可能對雙相情感障礙患者的心血管病變具有保護作用，但需進一步前瞻性研究驗證。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">約10年隨訪的177名雙相情感障礙患者</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">鋰鹽治療狀態</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未接受鋰鹽治療組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">胸部X光評估的主動脈鈣化與冠狀動脈鈣化</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span><span class="tag">精神藥理學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>老年雙相情感障礙中的氧化壓力、大腦抗氧化影像與認知老化：敘事性回顧</h3>
+          <p class="journal-source">The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry &middot; Oxidative Stress, Brain Antioxidant Imaging, and Cognitive Aging in Older Adults With Bipolar Disorder.</p>
+          <p>本綜述整合氧化壓力、透過質子磁共振儀（MRS）測量大腦谷胱甘肽抗氧化能力，以及鋰鹽等常用藥物的神經保護潛力，指出缺乏OABD的腦抗氧化影像資料，主張未來以生物標誌為錨點的研究與分層抗氧化干預。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">老年雙相情感障礙患者（OABD）</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">氧化壓力生物標誌與大腦抗氧化影像（MRS-GSH）；抗氧化藥物（鋰鹽、N-乙醯半胱氨酸等）</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康老年對照組；不同情緒狀態</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">認知老化軌跡、失智症風險、腦抗氧化容量</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">認知功能</span><span class="tag">失智症</span><span class="tag">腦影像</span><span class="tag">生物標記</span><span class="tag">神經科學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>老年重大精神疾病生活品質預測因子：前瞻性多中心研究</h3>
+          <p class="journal-source">Psychiatry research &middot; Predictors of quality of life in older adults with major psychiatric disorders: A prospective multicenter study.</p>
+          <p>結構方程模型顯示，憂鬱症狀嚴重度、認知障礙及抗精神病藥物複方與老年重大精神疾病患者較低生活品質獨立相關，而較高基準生活品質與較嚴重一般精神病症狀則與隨訪時較佳生活品質相關（後者可能為統計抑制或存活偏誤）。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">55歲以上診斷為精神分裂症、雙相情感障礙或重大憂鬱症的老年成人（法國63家精神中心）</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入（觀察性預測因子分析）</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同預測因子層級（精神症狀、認知、藥物、內科疾病、社會人口學）</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">隨訪時（中位數3年）的生活品質（QLS量表）</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">老年精神醫學</span><span class="tag">抗精神病藥物</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>乳癌患者雙相情感障礙與單極憂鬱症精神症狀軌跡：6個月縱貫研究</h3>
+          <p class="journal-source">Journal of Korean medical science &middot; Trajectory of Psychiatric Symptoms of Bipolar Disorder and Unipolar Depressive Disorder in Patients With Breast Cancer.</p>
+          <p>在接受精神藥物與支持性心理治療的乳癌患者中，雙相情感障礙組在憂鬱與焦慮症狀改善幅度小於單極憂鬱症組，且失眠改善不顯著，提示雙相情感障礙癌症患者需要更積極且差別化的精神照護。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">乳癌患者，分為單極憂鬱症組（51人）與雙相情感障礙組（27人）</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">精神藥物治療與支持性心理治療</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">單極憂鬱症對照組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">6個月內憂鬱（PHQ-9）、焦慮（GAD-7）與失眠（ISI）症狀軌跡</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">心理治療</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>躁鬱症譜系中執行功能型態：資料驅動分群研究</h3>
+          <p class="journal-source">Journal of psychiatric research &middot; Profiles of executive functioning across the bipolar disorder spectrum.</p>
+          <p>透過六項執行功能量表分群，發現 intact、選擇性受損與全域受損三種型態；雙相情感障礙組較健康對照組更可能出現選擇性受損，且較亞臨床雙相組更可能出現全域受損，與較高年齡、較低預病態功能、較少教育年數及較多抗精神病藥物使用相關。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人（雙相情感障礙、亞臨床雙相情感障礙與健康對照，共151人）</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入（執行功能神經心理評估）</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康對照組；亞臨床雙相情感障礙組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">執行功能分群（工作記憶、認知靈活性、言語流暢、計畫、反應抑制）與臨床功能結果</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">認知功能</span><span class="tag">功能評估</span><span class="tag">神經科學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#8</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>代謝發炎生物標誌與重大及常見精神疾病風險：大型前瞻性隊列研究</h3>
+          <p class="journal-source">Psychiatry research &middot; Metabolic-inflammatory biomarkers and risk of severe and common mental disorders: a large prospective cohort study.</p>
+          <p>在英國生物庫超過23萬參與者中，中位數隨訪14.3年，三項代謝發炎指數（RCII、NHR、CTI）皆與憂鬱、焦慮及整體精神疾病風險增加相關，其中NHR對雙相情感障礙具有獨特預測價值（風險比1.111）。</p>
+          <div class="pico-grid">
+          <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">英國生物庫230,147名參與者</span></div>
+          <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">代謝發炎指數（RCII、NHR、CTI）分層</span></div>
+          <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低風險四分位組</span></div>
+          <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">精神疾病發生風險（包括雙相情感障礙、憂鬱症、焦慮症）</span></div>
+        </div>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">OABD</span><span class="tag">生物標記</span><span class="tag">發炎</span><span class="tag">精神藥理學</span>
+            <a href="#" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">&#x1F4DA;</span>&#x5176;&#x4ED6;&#x503C;&#x5F97;&#x95DC;&#x6CE8;&#x7684;&#x6587;&#x737B;</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>從物質誘發精神病到慢性精神疾病：伊朗25年住院隊列研究</h3>
+          <p class="journal-source">Bipolar disorders</p>
+          <p>長達25年的伊朗隊列顯示，大麻及/或甲基安非他命引發的精神病患者中，約37.6%後續轉為精神分裂症或雙相情感障礙，雙重物質使用與家族精神病史顯著增加雙相情感障礙轉譯風險。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">復發預防</span><span class="tag">藥物安全</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>加速式右額葉經顱直流電刺激用於青少年精神病性躁症：回顧性簡短報告</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>加速式右額葉經顱直流電刺激在青少年精神病性躁症中可行且耐受良好，躁狂與精神病症狀顯著改善，但缺乏對照與長期隨訪。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">心理治療</span><span class="tag">住院</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>拉丁美洲綜合醫院電痙攣療法：波哥大16年回顧性研究</h3>
+          <p class="journal-source">The journal of ECT</p>
+          <p>在以高齡臨床複雜患者為主的拉丁美洲綜合醫院，電痙攣療法臨床反應率達77.5%，不良事件率低，證實在資源有限環境下電痙攣療法仍安全有效。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">電痙攣治療</span><span class="tag">老年精神醫學</span><span class="tag">住院</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>社區心理健康問題與近期自殺危機人群的簡短遠距心理社會介入：英國RAPID自適應多臂多期隨機對照試驗</h3>
+          <p class="journal-source">The lancet. Psychiatry</p>
+          <p>遠距心理社會介入（SAFETEL、PREVAIL、BrighterSide）旨在降低嚴重精神疾病與自殺危機人群的精神住院率，試驗仍在進行中，最終結果待定。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">自殺防治</span><span class="tag">心理治療</span><span class="tag">住院</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>澳洲精神疾病自我歧視的盛行率與相關因素：全國代表性調查結果</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>澳洲全國調查顯示，嚴重精神疾病（如精神分裂症、雙相情感障礙、人格障礙）患者中中度至重度自我歧視比例較高（57.3%），ISMI-9量表具有良好信效度，支持加強自我歧視干預。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">照護者</span><span class="tag">社會決定因素</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Z安眠藥處方對憂鬱症電痙攣療法臨床、認知與癲癇持續時間結果的關聯</h3>
+          <p class="journal-source">Journal of psychiatric research</p>
+          <p>在電痙攣療法前常規暫停Z安眠藥的環境中，Z安眠藥處方與臨床反應或運動癲癇持續時間無關，但與較短再定向時間與腦電圖癲癇持續時間相關。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">電痙攣治療</span><span class="tag">藥物安全</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>躁鬱症與失智症的神經影像學區分與跨文化精神醫學視角</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>透過靜態功能磁共振與高斯混合模型分析，雙相情感障礙與重大憂鬱症在憂鬱發作與部分緩解期可經腦功能模式區分，但完全緩解期難以區別，提供跨疾病病程診斷新視角。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">腦影像</span><span class="tag">跨文化精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>躁鬱症譜系中血管鈣化與鋰鹽治療的關聯研究（重複標題條目）</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>本條目與top_picks第3名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>躁鬱症譜系中執行功能型態研究（重複標題條目）</h3>
+          <p class="journal-source">Journal of psychiatric research</p>
+          <p>本條目與top_picks第7名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">認知功能</span><span class="tag">功能評估</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>躁鬱症與精神分裂症早期發病中的旁中線視丘核體積差異：神經影像研究</h3>
+          <p class="journal-source">Psychiatry research. Neuroimaging</p>
+          <p>早期發病精神分裂症患者的旁中線視丘核體積小於雙相情感障礙（含無精神病型）與健康對照，提示該核團可能有助於兩者神經解剖區分，但樣本小且需複製。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">腦影像</span><span class="tag">神經科學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>代謝發炎生物標誌與精神疾病風險研究（重複標題條目）</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>本條目與top_picks第8名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生物標記</span><span class="tag">發炎</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>中國焦慮、憂鬱與躁鬱症的負擔與趨勢：1990至2023年連接點、年齡-期別-隊列效應與預測</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>根據全球疾病負擔研究2023數據，中國焦慮與憂鬱症年齡標準化傷病調整生命年失失率總體上升，而躁鬱症相對穩定，躁鬱症負擔主要集中於中年，女性發病率較男性高。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">社會決定因素</span><span class="tag">老年精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>精神分裂症與情緒失調症中孤獨感在常規治療12週期間的預測因子與軌跡</h3>
+          <p class="journal-source">European archives of psychiatry and clinical neuroscience</p>
+          <p>在精神分裂症譜系與情緒障礙患者中，年輕年齡與較高基準孤獨感預測12週內孤獨感減少較多；較高年齡與孤獨感持續性相關，兒童期創傷與孤獨感之間的關聯隨時間穩定。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">老年精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>適應性與逆向童年經驗量表的發展與初步驗證：Duluth復原力計畫</h3>
+          <p class="journal-source">Journal of child &amp; adolescent trauma</p>
+          <p>本研究發展並驗證同時測量適應性與逆向童年經驗的AACE量表，包含時機、首要性、感知影響與強度等資訊，具有良好信效度，可用於評估童年經驗對後續精神健康的影響。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">照護者</span><span class="tag">社會決定因素</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>兒童期發病躁鬱症年輕成人中的易怒心理社會影響</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>兒童期發病躁鬱症年輕成人易怒程度顯著高於健康對照，且易怒頻率與嚴重度與功能障礙及被動自殺念頭相關，提示即使成年後仍需評估與治療易怒以改善功能與降低自殺風險。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">自殺防治</span><span class="tag">功能評估</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>躁鬱症與單極憂鬱症整個疾病過程中的不同腦功能模式：高斯混合模型分析（重複條目）</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>本條目與all_papers第11名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見前項摘要。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">腦影像</span><span class="tag">神經科學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>躁鬱症譜系中鋰鹽治療與血管鈣化關聯（重複條目）</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>本條目與top_picks第3名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>鋰鹽使用與身體共病的關聯：GAGE-BD國際橫斷面研究（重複條目）</h3>
+          <p class="journal-source">Acta psychiatrica Scandinavica</p>
+          <p>本條目與top_picks第2名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span><span class="tag">藥物安全</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>氧化壓力、大腦抗氧化影像與老年躁鬱症認知老化（重複條目）</h3>
+          <p class="journal-source">The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry</p>
+          <p>本條目與top_picks第4名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">認知功能</span><span class="tag">失智症</span><span class="tag">腦影像</span><span class="tag">生物標記</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>老年重大精神疾病生活品質預測因子研究（重複條目）</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>本條目與top_picks第5名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">抗精神病藥物</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>電痙攣療法憂鬱症患者家族嚴重精神疾病病史與臨床軌跡關聯</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>丹麥全國登記資料顯示，接受電痙攣療法的憂鬱症患者中，父母或兄弟姊妹有嚴重精神疾病病史的比例較高，且與電痙攣療法後2至5年再次接受電痙攣療法的風險增加相關，但未與自殺行為或再住院率增加相關。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">電痙攣治療</span><span class="tag">復發預防</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>憂鬱症個體中季節性與季節性情緒失調的遺傳與環境預測因子</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>在有憂鬱症病史的個體中，季節性情緒失調與緯度呈正相關，且與多項精神特質的多基因評分（包括雙相情感障礙遺傳風險）以及維生素D水準有關，提示季節性情緒失調的病因涉及基因與環境交互作用。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生物標記</span><span class="tag">睡眠與日夜節律</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>躁鬱症與躁鬱症譜系中規律身體運動與認知表現的關聯：橫斷面分析</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>在穩定期躁鬱症患者中，規律身體運動組的整體認知表現顯著優於非運動組，尤其在言語學習與工作記憶子領域，效應值達中等至大（Cohen's d=0.95），支持運動作為認知輔助干預的潛在價值。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">認知功能</span><span class="tag">生活品質</span><span class="tag">功能評估</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>故意自傷患者憂鬱症與未來自殺行為風險</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>在故意自傷後的5年隨訪中，重大憂鬱症診斷本身並非後續自殺行為的獨立預測因子，而憂鬱症狀嚴重度（MADRS-S）與風險呈微弱關聯，預測效能有限，提示自殺風險評估不應僅依憑憂鬱症診斷。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">自殺防治</span><span class="tag">功能評估</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>雙相情感障礙體內胼胝體區域微結構改變：擴散磁共振纖維束追蹤研究及腦年齡探索性分析</h3>
+          <p class="journal-source">Psychiatry research. Neuroimaging</p>
+          <p>雙相情感障礙患者體內胼胝體多區域顯示分離 anisotropy降低與擴散度增加，特別是大腦後部軸纖維的徑向擴散度增加，但未發現腦年齡加速跡象，提示局部白質微結構退化而非廣泛腦絨合體退化。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">腦影像</span><span class="tag">神經科學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>乳癌患者雙相情感障礙與單極憂鬱症精神症狀軌跡研究（重複條目）</h3>
+          <p class="journal-source">Journal of Korean medical science</p>
+          <p>本條目與top_picks第6名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>代謝發炎生物標誌與嚴重及常見精神疾病風險研究（重複條目）</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>本條目與top_picks第8名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生物標記</span><span class="tag">發炎</span><span class="tag">精神藥理學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>雙相情感障礙患者精神病症狀領域與糖化血色素關聯探討：BE-PSD與HbA1c</h3>
+          <p class="journal-source">Journal of psychosomatic research</p>
+          <p>在精神分裂症與情緒失調症住院患者中，較高年齡、較高BMI與較嚴重的躁狂/興奮症狀與較高糖化血色素相關，但躁狂/興奮關聯在敏感性分析中未達顯著，需進一步研究以釐清精神症狀與血糖控制之關係。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生物標記</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>電痙攣療法憂鬱症患者家族嚴重精神疾病病史與臨床軌跡關聯（重複條目）</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>本條目與all_papers第21名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見前項摘要。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">電痙攣治療</span><span class="tag">復發預防</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>乳癌患者雙相情感障礙與單極憂鬱症精神症狀軌跡研究（重複條目）</h3>
+          <p class="journal-source">Journal of Korean medical science</p>
+          <p>本條目與top_picks第6名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">生活品質</span><span class="tag">功能評估</span><span class="tag">多重心身疾病</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>鋰鹽長期暴露與老年雙相情感障礙慢性腎臟病研究（重複條目）</h3>
+          <p class="journal-source">Current opinion in psychiatry</p>
+          <p>本條目與top_picks第1名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">鋰鹽</span><span class="tag">藥物安全</span><span class="tag">老年精神醫學</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>鋰鹽使用與身體共病的關聯：GAGE-BD國際橫斷面研究（重複條目）</h3>
+          <p class="journal-source">Acta psychiatrica Scandinavica</p>
+          <p>本條目與top_picks第2名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">鋰鹽</span><span class="tag">多重心身疾病</span><span class="tag">藥物安全</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>氧化壓力、大腦抗氧化影像與老年躁鬱症認知老化（重複條目）</h3>
+          <p class="journal-source">The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry</p>
+          <p>本條目與top_picks第4名為同一篇論文，此處僅作原始資料庫記錄保留，臨床意義請參見精選清單。</p>
+          <div class="card-footer">
+            <span class="tag">老年躁鬱症</span><span class="tag">認知功能</span><span class="tag">失智症</span><span class="tag">腦影像</span><span class="tag">生物標記</span>
+            <a href="#" target="_blank" rel="noopener">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">&#x1F4CA;</span>&#x4E3B;&#x984C;&#x5206;&#x4F48;</div>
+            <div class="topic-row">
+              <span class="topic-name">老年躁鬱症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">14</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">鋰鹽</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:36%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">認知功能</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">電痙攣治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">多重心身疾病</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">腦影像</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">生活品質</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">失智症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">生物標記</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">發炎</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">藥物安全</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">老年精神醫學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:43%"></div></div>
+              <span class="topic-count">6</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">&#x1F3F7;&#xFE0F;</span>&#x95DC;&#x9375;&#x5B57;</div><div class="keywords"><span class="keyword">老年躁鬱症</span><span class="keyword">OABD</span><span class="keyword">鋰鹽</span><span class="keyword">認知功能</span><span class="keyword">血管鈣化</span><span class="keyword">慢性腎臟病</span><span class="keyword">氧化壓力</span><span class="keyword">腦影像</span><span class="keyword">生物標記</span><span class="keyword">生活品質</span><span class="keyword">多重心身疾病</span><span class="keyword">老年精神醫學</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">&#x1F3E5;</span>
+      <span class="banner-name">&#x674E;&#x653F;&#x6D0B;&#x8EAB;&#x5FC3;&#x8A3A;&#x6240;&#x9996;&#x9801;</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">&#x1F4E8;</span>
+      <span class="banner-name">&#x8A02;&#x95B1;&#x96FB;&#x5B50;&#x5831;</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">&#x2615;</span>
+      <span class="banner-name">Buy Me a Coffee</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>&#x8CC7;&#x6599;&#x4F86;&#x6E90;&#xFF1A;PubMed &middot; &#x5206;&#x6790;&#x6A21;&#x578B;&#xFF1A;nvidia/nemotron-3.5-super-vl-120b-a12b</span>
+    <span><a href="https://github.com/u8901006/elder-bipolar">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
